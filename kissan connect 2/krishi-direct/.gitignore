@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/
+*.log
+.DS_Store
+Thumbs.db
+backend/data/
+pglite-data/
+.pglite/

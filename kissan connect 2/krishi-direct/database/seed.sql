@@ -1,0 +1,22 @@
+-- KrishiDirect demo seed (documentation).
+-- Runtime seeding hashes passwords with bcrypt in backend/scripts/initDb.js.
+-- All DEMO accounts use password: Demo@123
+-- Do not use these accounts in production.
+
+-- admin@krishidirect.demo                 admin
+-- ramesh.patil@krishidirect.demo          farmer (Nashik)
+-- sunita.devi@krishidirect.demo           farmer (Punjab)
+-- arjun.reddy@krishidirect.demo           farmer (Anantapur)
+-- meena.sharma@krishidirect.demo          farmer (Kota)
+-- prakash.gaikwad@krishidirect.demo       farmer (Satara)
+-- nashik.fpo@krishidirect.demo            FPO
+-- annapurna.fpo@krishidirect.demo         FPO
+-- priya.mehta@krishidirect.demo           consumer
+-- rahul.singh@krishidirect.demo           consumer
+-- aisha.khan@krishidirect.demo            consumer
+-- hotel.sahyadri@krishidirect.demo        bulk buyer
+-- freshmart.buyer@krishidirect.demo       bulk buyer
+-- imran.driver@krishidirect.demo          delivery
+-- kavita.rider@krishidirect.demo          delivery
+
+-- Prefer: npm start  (auto-seeds if the database is empty)

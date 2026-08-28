@@ -1,0 +1,1 @@
+async function loadNotifications(){try{return (await KD.api('/notifications')).notifications||[]}catch{return []}}

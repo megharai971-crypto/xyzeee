@@ -1,0 +1,10 @@
+.dash { display: grid; grid-template-columns: 240px 1fr; min-height: calc(100vh - 72px); }
+.side {
+  background: var(--green-dark); color: #d7ebe0; padding: 24px 16px;
+}
+.side a { display: block; color: #d7ebe0; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+.side a.active, .side a:hover { background: rgba(255,255,255,0.08); color: #fff; }
+.dash-main { padding: 24px; }
+.kpi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.kpi .card strong { font-size: 1.6rem; font-family: var(--font); display: block; }
+.chart-box { min-height: 260px; }
